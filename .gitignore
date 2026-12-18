@@ -1,0 +1,23 @@
+# video pipeline output (large, rebuilt by the code)
+video/*.npy
+video/*.pkl
+video/*.mp4
+video/*.wav
+video/*.png
+video/*.jpg
+video/parts*/
+video/l[0-9]*.txt
+__pycache__/
+*.log
+
+# Unity (for the game later)
+game/[Ll]ibrary/
+game/[Tt]emp/
+game/[Oo]bj/
+game/[Bb]uild/
+game/[Bb]uilds/
+game/[Ll]ogs/
+game/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+.vs/
